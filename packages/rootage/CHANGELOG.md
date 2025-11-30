@@ -1,5 +1,11 @@
 # @seed-design/rootage-artifacts
 
+## 1.1.5
+
+### Patch Changes
+
+- db5de74: PageBanner에 tone="magic" 스타일을 추가합니다.
+
 ## 1.1.4
 
 ### Patch Changes

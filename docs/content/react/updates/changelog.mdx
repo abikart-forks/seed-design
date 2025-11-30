@@ -3,6 +3,36 @@ title: Changelog
 description: 최신 업데이트와 변경사항을 기록합니다.
 ---
 
+## 2025.11.30
+
+Figma 엔티티 및 Codegen을 업데이트합니다. (신규 아이콘 및 `ResultSection` Codegen 지원) [`23e9246`](https://github.com/daangn/seed-design/commit/23e9246cb6450a94f6afe7006d1fae413cabc826)
+
+영향받는 패키지
+- 📦 [@seed-design/codemod@1.0.1](https://npmjs.com/package/@seed-design/codemod/v/1.0.1)
+- 📦 [@seed-design/figma@1.1.10](https://npmjs.com/package/@seed-design/figma/v/1.1.10)
+
+---
+
+PageBanner에 tone="magic" 스타일을 추가합니다. [`db5de74`](https://github.com/daangn/seed-design/commit/db5de74c6c8ad7b434372e498443c5d706f3279b)
+
+영향받는 패키지
+- 📦 [@seed-design/css@1.1.10](https://npmjs.com/package/@seed-design/css/v/1.1.10)
+- 📦 [@seed-design/react@1.1.10](https://npmjs.com/package/@seed-design/react/v/1.1.10)
+- 📦 [@seed-design/rootage-artifacts@1.1.5](https://npmjs.com/package/@seed-design/rootage-artifacts/v/1.1.5)
+
+---
+
+Field(TextField)의 스타일을 수정합니다. [`a12e49b`](https://github.com/daangn/seed-design/commit/a12e49b6f3a7fdec66c12666a35b15a4787d3aca)
+
+- `maxGraphemeCount`를 사용하지만 `description`을 사용하지 않는 경우 `maxGraphemeCount`가 우측이 아닌 좌측에 표시되는 문제를 수정합니다.
+- Tailwind Preflight 사용 시 Character Count 영역이 디자인 의도보다 높이를 더 많이 차지하는 문제를 수정합니다.
+
+영향받는 패키지
+- 📦 [@seed-design/css@1.1.10](https://npmjs.com/package/@seed-design/css/v/1.1.10)
+- 📦 [@seed-design/react@1.1.10](https://npmjs.com/package/@seed-design/react/v/1.1.10)
+
+---
+
 ## 2025.11.26
 
 `AppBar`에 적용되는 그라디언트를 `AppScreen`으로 이동합니다. [`37d332d`](https://github.com/daangn/seed-design/commit/37d332daf30f0f61e4e1692e896021a73b38287c)

@@ -1,5 +1,11 @@
 # @seed-design/codemod
 
+## 1.0.1
+
+### Patch Changes
+
+- 23e9246: Figma 엔티티 및 Codegen을 업데이트합니다. (신규 아이콘 및 `ResultSection` Codegen 지원)
+
 ## 1.0.0
 
 ### Major Changes
